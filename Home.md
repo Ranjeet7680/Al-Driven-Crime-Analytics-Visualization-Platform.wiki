@@ -71,7 +71,8 @@ CrimeScope AI 2.0 Documentation Hierarchy
 │   ├── [12. Native Web Audio Synthesizer](12-Native-Web-Audio-Synthesizer-Engine) — Mathematical sound synthesis with zero MP3 assets
 │   ├── [13. Design System & Accessibility](13-Design-System,-Themes-&-Accessibility) — Obsidian/Pastel themes, 3D tilt & WCAG AA
 │   ├── [14. 37-District Tactical Atlas](14-37-District-Tactical-Atlas-&-Intelligence-Profiles) — Complete jurisdiction profiles & directives
-│   └── [22. City Crime Analysis & Commissionerates](22-City-Crime-Analysis-&-Commissionerates) — Urban crime graphs, pie charts, and city dossiers
+│   ├── [22. City Crime Analysis & Commissionerates](22-City-Crime-Analysis-&-Commissionerates) — Urban crime graphs, pie charts, and city dossiers
+│   └── [23. Multilingual Engine & All-Language Voice](23-End-to-End-Multilingual-Engine-&-All-Language-Voice-Support) — 8-language localization, Web Speech STT/TTS & audio HUD
 │
 └── 🚀 Deployment, Operations & Governance
     ├── [15. Installation & Zero-Build Setup](15-Installation,-Deployment-&-Zero-Build-Setup) — Instant demo, local servers & GitHub Pages CI/CD

@@ -21,7 +21,18 @@ Design System Color Palettes
 
 ---
 
-## 🕶️ 2. Glassmorphism & Cybernetic HUD Tokens
+## 🛡️ 2. 3D Cyber Hologram Emblem & Brand Identity
+
+The platform brand emblem is an animated 3D holographic SVG shield featuring:
+- **Outer Orbital Ring (`.hologram-ring-outer`)**: Rotating dashed circular neon ring orbiting with continuous 18s velocity (`@keyframes orbitalRingRotate`).
+- **Tactical Cyber Shield (`.hologram-shield`)**: Multi-vertex polygon shield filled with deep cybernetic purple-to-cyan gradient.
+- **Laser Scanner Sweep (`.hologram-scanner-beam`)**: Vertical neon cyan scanner beam traversing up and down the shield (`@keyframes beamSweep`).
+- **Metallic Brand Typography**: `CrimeScope` title with animated iridescent gradient shine (`@keyframes textShine`).
+- **Futuristic AI 2.0 Badge**: Glowing royal purple badge with luminous drop-shadow.
+
+---
+
+## 🕶️ 3. Glassmorphism & Cybernetic HUD Tokens
 
 The user interface uses modern CSS backdrop filters to create depth while maintaining readability:
 
@@ -38,17 +49,11 @@ The user interface uses modern CSS backdrop filters to create depth while mainta
 
 ---
 
-## 🔤 3. Typography Hierarchy
+## ♿ 4. Accessibility & Inclusive Design
 
-* **Display & Headings**: `Space Grotesk` (Geometric sans-serif conveying tactical authority).
-* **Body & User Interface**: `Inter` (Optimized for screen legibility at small sizes).
-* **Data, Counts & Code**: `JetBrains Mono` (Monospaced tabular digits preventing number jitter).
-
----
-
-## ♿ 4. Accessibility & WCAG 2.1 AA Compliance
-
-* **High Contrast Ratios**: All text elements maintain contrast ratios exceeding **4.5:1** against backgrounds.
+* **High Contrast Mode**: Toggleable high-contrast color scheme via `#contrast-toggle`.
+* **Reduced Motion**: Respects user motion sensitivity preferences (`#motion-toggle` and `prefers-reduced-motion`).
+* **Dyslexia-Friendly Font**: Specialized high-readability typography toggle (`#dyslexia-font-toggle`).
+* **Colorblind Modes**: Built-in adaptations for Protanopia, Deuteranopia, and Tritanopia.
 * **Full Keyboard Navigation**: Complete application controllable via <kbd>Tab</kbd>, <kbd>Enter</kbd>, <kbd>Esc</kbd>, and <kbd>Ctrl+K</kbd>.
-* **Semantic HTML Elements**: Proper ARIA landmarks (`<header>`, `<main>`, `<nav>`, `<article>`, `<dialog>`).
-* **Motion Preferences**: Respects `prefers-reduced-motion` media queries.
+* **Multi-Language Speech Accessibility**: Spoken audio alternatives for visually impaired dispatchers across 8 Indian languages.
