@@ -12,7 +12,7 @@ The **CrimeScope AI 2.0 Incident Alert Center** continuously monitors incoming i
 
 An alert is classified as an **Operational Anomaly** if the recorded incident frequency $x_t$ over a sliding time window $t$ diverges from the 30-day moving average $\mu_{30}$ by more than $2.5$ standard deviations ($\sigma_{30}$):
 
-$$Z = rac{x_t - \mu_{30}}{\sigma_{30}} > 2.5$$
+$$Z = \frac{x_t - \mu_{30}}{\sigma_{30}} > 2.5$$
 
 ```
 Statistical Anomaly Classification Matrix

@@ -206,12 +206,12 @@ City Resolution & Disposal Rate (%)
 
 Urban crime models in CrimeScope AI 2.0 apply an **Urban Density Multiplier ($U_m$)** to account for transit velocity, population concentration, and anonymous commercial footfalls:
 
-$$U_m = 1.0 + lpha \cdot \log_{10}\left(rac{	ext{PopDensity}_d}{	ext{StateDensity}_{	ext{avg}}}ight) + eta \cdot \left(rac{	ext{CommercialTransit}_d}{100}ight)$$
+$$U_m = 1.0 + \alpha \cdot \log_{10}\left(\frac{\text{PopDensity}_d}{\text{StateDensity}_{\text{avg}}}\right) + \beta \cdot \left(\frac{\text{CommercialTransit}_d}{100}\right)$$
 
 Where:
-* $lpha = 0.35$ (Urban density elasticity coefficient).
-* $eta = 0.20$ (Transit and commercial hub weighting).
-* Result: Bengaluru City exhibits $U_m = 1.62$, while rural districts exhibit $U_m pprox 0.85 - 1.05$.
+* $\alpha = 0.35$ (Urban density elasticity coefficient).
+* $\beta = 0.20$ (Transit and commercial hub weighting).
+* Result: Bengaluru City exhibits $U_m = 1.62$, while rural districts exhibit $U_m \approx 0.85 - 1.05$.
 
 ---
 

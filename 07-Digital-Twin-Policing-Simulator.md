@@ -12,12 +12,13 @@ The **CrimeScope AI 2.0 Digital Twin Simulator** enables police commissioners, R
 
 The projected percentage reduction in crime ($\Delta C$) resulting from simulated tactical interventions is governed by a multi-variable non-linear deterrence elasticity equation:
 
-$$\Delta C = - \left[ w_p \cdot (\Delta P)^{0.75} + w_l \cdot (\Delta L)^{0.50} + w_c \cdot (\Delta C_{	ext{cctv}})^{0.60} - w_f \cdot (\Delta F)^{0.80} - w_r \cdot (\Delta R) ight]$$
+$$\Delta C = - \left[ w_p \cdot (\Delta P)^{0.75} + w_l \cdot (\Delta L)^{0.50} + w_c \cdot (\Delta C_{\text{cctv}})^{0.60} - w_f \cdot (\Delta F)^{0.80} - w_r \cdot (\Delta R) \right]$$
+ight]$$
 
 Where:
 * $\Delta P \in [0, 1.0]$ = Percentage increase in mobile patrol frequency.
 * $\Delta L \in [0, 1.0]$ = Percentage improvement in street lighting coverage.
-* $\Delta C_{	ext{cctv}} \in [0, 1.0]$ = Percentage increase in optical CCTV surveillance density.
+* $\Delta C_{\text{cctv}} \in [0, 1.0]$ = Percentage increase in optical CCTV surveillance density.
 * $\Delta F \in [0, 1.0]$ = Festival or mega-event public crowd influx surge.
 * $\Delta R \in [-0.5, 0.5]$ = Change in emergency dispatch response time.
 * $w_p = 0.40, \; w_l = 0.20, \; w_c = 0.25, \; w_f = 0.10, \; w_r = 0.05$ = Empirically calibrated elasticity coefficients.
