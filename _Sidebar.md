@@ -29,6 +29,7 @@
 
 #### 🚀 Deployment & Governance
 * [⚙️ 15. Setup & Zero-Build Launch](15-Installation,-Deployment-&-Zero-Build-Setup)
+* [☁️ 24. Zoho Catalyst & QuickML](24-Zoho-Catalyst-Cloud-&-QuickML-11-Engine-Suite)
 * [📖 16. Tactical Field SOPs](16-Command-Center-User-Manual-&-Tactical-SOPs)
 * [🔐 17. Security & Ethics](17-Security,-Data-Privacy-&-Algorithmic-Ethics)
 * [💰 18. Financial Feasibility & TCO](18-Financial-Feasibility-&-TCO-Comparison)

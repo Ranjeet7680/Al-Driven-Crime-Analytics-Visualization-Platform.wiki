@@ -34,17 +34,36 @@ Daily Tactical Command Workflow
 
 ---
 
-## ⌨️ 2. Global Keyboard Shortcuts Cheat Sheet
+## ⌨️ 2. Global Tactical Keyboard Shortcuts Cheat Sheet
 
+CrimeScope AI 2.0 includes a comprehensive, power-user tactical keyboard navigation engine:
+
+### Navigation Chords ("Go To" Sequences)
+| Key Sequence | Destination Page | Context |
+|---|---|---|
+| <kbd>G</kbd> then <kbd>H</kbd> | **Home / Dashboard Overview** | Instant return to root overview |
+| <kbd>G</kbd> then <kbd>M</kbd> | **Geospatial Hotspot Map** | Statewide radar cluster view |
+| <kbd>G</kbd> then <kbd>P</kbd> | **AI Prediction Engine** | Multi-horizon risk forecasts |
+| <kbd>G</kbd> then <kbd>X</kbd> | **AI Explainability Center** | Factor attribution & SHAP insights |
+| <kbd>G</kbd> then <kbd>A</kbd> | **Real-Time Incident Alerts** | Active threat & anomaly board |
+| <kbd>G</kbd> then <kbd>C</kbd> | **AI Copilot Assistant** | Opens AI chat interface |
+| <kbd>G</kbd> then <kbd>S</kbd> | **Policy Simulator** | Digital twin scenario modeling |
+| <kbd>G</kbd> then <kbd>T</kbd> | **Meet Our Team** | Innovator team profiles |
+| <kbd>J</kbd> or <kbd>]</kbd> | **Cycle Next Page** | Forward page sequence |
+| <kbd>K</kbd> or <kbd>[</kbd> | **Cycle Previous Page** | Backward page sequence |
+
+### Quick Commands & Actions
 | Key Combination | Action | Operational Context |
 |---|---|---|
-| <kbd>Ctrl</kbd> + <kbd>K</kbd> / <kbd>Cmd</kbd> + <kbd>K</kbd> | **Open Fast Finder** | Anywhere in application |
-| <kbd>Esc</kbd> | **Dismiss Active Modal** | Command Palette, District Modal, Report |
-| <kbd>↓</kbd> / <kbd>↑</kbd> | **Cycle Search Results** | Inside Fast Finder |
-| <kbd>Enter</kbd> | **Execute Selected Action**| Inside Fast Finder |
-| <kbd>Tab</kbd> | **Focus Next Interactive Element** | Full UI accessibility |
-
----
+| <kbd>Ctrl</kbd> + <kbd>K</kbd> / <kbd>Cmd</kbd> + <kbd>K</kbd> | **Open Fast Finder** | Rapid search across 37 districts & crimes |
+| <kbd>/</kbd> | **Quick Fast Finder** | Single-key trigger (outside text fields) |
+| <kbd>?</kbd> / <kbd>Shift</kbd> + <kbd>/</kbd> | **Open Shortcuts Cheat Sheet** | Tactical modal help screen |
+| <kbd>T</kbd> | **Toggle Theme** | Obsidian Night 🌙 ↔ Pastel Day ☀️ |
+| <kbd>M</kbd> | **Toggle Audio Sound FX** | Mute 🔇 ↔ Web Audio Synthesizer 🔊 |
+| <kbd>B</kbd> | **Toggle Sidebar Navigation** | Expand / collapse navigation rail |
+| <kbd>C</kbd> | **Focus AI Copilot Input** | Jump directly into conversational chat |
+| <kbd>Ctrl</kbd> + <kbd>E</kbd> | **Export Executive Report** | Generate printable / JSON brief |
+| <kbd>Esc</kbd> | **Dismiss Active Modal** | Closes any modal, dropdown, or palette |
 
 ## 📄 3. Generating & Exporting Executive Reports
 
